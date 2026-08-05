@@ -1,0 +1,29 @@
+import java.util.Scanner;
+
+public class test {
+
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        int [][] matrix = new int [3][5];
+
+        for(int col = 0;  col < matrix.length; col++){
+            for(int row = 0;  row < matrix.length; col++){
+                System.out.print("Enter value: ");
+                matrix[row][col] = input.nextInt();
+            }
+        }
+
+        System.out.println("\n Matrix: ");
+
+        for(int row = 0; row < matrix.length; row++){
+            for(int col = 0; col < matrix.length; col++){
+                System.out.print(matrix[row][col] + "\t");
+            }
+            System.out.println();
+        }
+        input.close();
+        
+    }
+	
+}

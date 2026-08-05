@@ -6,19 +6,14 @@ public class ModifyElement {
             {7, 8, 9}
         };
 
-        matrix [1][2] = 20;
-        matrix [2][0] = 12;
+        matrix[2][1] = 55;
+        matrix[1][0] = 44;
 
-        System.out.println(matrix[1][2]);
-
-        for (int row = 0; row < matrix.length; row++){
-            for (int col = 0; col < matrix.length; col++){
-                System.out.print(matrix[row][col] + "\t");
+        for(int row = 0; row < matrix.length; row++){
+            for(int col = 0; col < matrix.length; col++){
+                System.out.print(matrix[row][col] + " ");
             }
             System.out.println();
         }
-        
-        // System.out.print(matrix + "\t");
-        // System.out.println(matrix[2][1]);
     }
 }
