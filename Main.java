@@ -2,14 +2,53 @@ public class Main{
 
     public static void main(String[] args) {
 
+        // DOG OBJECT
+        Dog dog = new Dog();
+        dog.makeSound();
+
+        // SOFTWARE ENGINEER SUB CLASS
+        SoftwareEngineer engineer = new SoftwareEngineer();
+        engineer.name = "David";
+        engineer.salary = 500000;
+        engineer.programmingLanguage = "Java";
+
+        engineer.work();
+        System.out.println("Employee Info \n");
+        
+        engineer.displayInfo();
+        engineer.writeCode();
+
+        System.out.println();
+
+        // PRODUCT MANAGER SUB CLASS
+        ProductManager manager = new ProductManager();
+        manager.name = "Joy";
+        manager.salary = 300000;
+        manager.product = "Internal Tools";
+
+        manager.work();
+        manager.displayInfo();
+        manager.manageProduct();
+        System.out.println();
+        
+       
+       
+       
+       
+        
+        
+        // Person person1 = new Person();
+        // person1.introduce();
+        
         // CREATES AN OBJECT OF STUDENT CLASS
-        Student student1 = new Student();
+        // Student student1 = new Student();
 
         // CALLING THE SETTER TO MODIFY / UPDATE THE AGE EXTERNALLY
-        student1.setAge(-15);
+        // student1.setAge(-15);
         // CALLING THE GETTER TO GET THE AGE
-        System.out.println(student1.getAge());
+        // System.out.println(student1.getAge());
 
+        
         // AN OBJECT CREATED PASSING VALUES REQUIRED FROM THE PARAMETERS
         // Student student1 = new Student("Jude", 20, "ADSE");  
         
