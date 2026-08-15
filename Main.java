@@ -2,34 +2,44 @@ public class Main{
 
     public static void main(String[] args) {
 
-        // DOG OBJECT
-        Dog dog = new Dog();
-        dog.makeSound();
-
-        // SOFTWARE ENGINEER SUB CLASS
-        SoftwareEngineer engineer = new SoftwareEngineer();
-        engineer.name = "David";
-        engineer.salary = 500000;
-        engineer.programmingLanguage = "Java";
-
-        engineer.work();
-        System.out.println("Employee Info \n");
+        // Payment payment = new Payment();
         
-        engineer.displayInfo();
-        engineer.writeCode();
+        var card = new CardPayment(5000);
+        card.makePayment();
+        card.showAmount();
 
-        System.out.println();
+        var transfer = new BankTransfer(5000);
+        transfer.makePayment();
+        transfer.showAmount();
+        
+        // DOG OBJECT
+        // Dog dog = new Dog();
+        // dog.makeSound();
 
-        // PRODUCT MANAGER SUB CLASS
-        ProductManager manager = new ProductManager();
-        manager.name = "Joy";
-        manager.salary = 300000;
-        manager.product = "Internal Tools";
+        // // SOFTWARE ENGINEER SUB CLASS
+        // SoftwareEngineer engineer = new SoftwareEngineer();
+        // engineer.name = "David";
+        // engineer.salary = 500000;
+        // engineer.programmingLanguage = "Java";
 
-        manager.work();
-        manager.displayInfo();
-        manager.manageProduct();
-        System.out.println();
+        // engineer.work();
+        // System.out.println("Employee Info \n");
+        
+        // engineer.displayInfo();
+        // engineer.writeCode();
+
+        // System.out.println();
+
+        // // PRODUCT MANAGER SUB CLASS
+        // ProductManager manager = new ProductManager();
+        // manager.name = "Joy";
+        // manager.salary = 300000;
+        // manager.product = "Internal Tools";
+
+        // manager.work();
+        // manager.displayInfo();
+        // manager.manageProduct();
+        // System.out.println();
         
        
        
